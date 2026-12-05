@@ -1,0 +1,6 @@
+com\example\courier\Repository\ParcelRepository.class
+com\example\courier\DAO\ParcelDAO.class
+com\example\courier\CourierApplication.class
+com\example\courier\Service\ParcelService.class
+com\example\courier\Controller\ParcelController.class
+com\example\courier\Model\ParcelEntity.class
